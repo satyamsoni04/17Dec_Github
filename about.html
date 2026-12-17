@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Simple Web Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html">My Page</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <button id="themeButton" class="theme-button" type="button">
+          🌙 Dark
+        </button>
+      </div>
+    </nav>
+
+    <main class="container">
+      <p class="eyebrow">ABOUT THIS PROJECT</p>
+      <h1>Built with HTML, CSS &amp; JavaScript</h1>
+      <p class="feature-copy">
+        This small demo shows how a responsive page can use separate files for
+        structure, styling, and behavior.
+      </p>
+      <a href="index.html"><button type="button">Back to Home</button></a>
+    </main>
+
+    <script src="theme.js"></script>
+  </body>
+</html>

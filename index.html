@@ -1,18 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple interactive demo website" />
     <title>Simple Web Page</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html">My Page</a>
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <button id="themeButton" class="theme-button" type="button">
+          🌙 Dark
+        </button>
+      </div>
+    </nav>
+
     <main class="container">
-        <h1 id="heading">Hello, World!</h1>
-        <p>Click the button to change the message.</p>
-        <button id="changeButton">Change Message</button>
+      <p class="eyebrow">WELCOME</p>
+      <h1 id="heading">Hello, World!</h1>
+      <p id="description">Click the button to change the message.</p>
+      <button id="changeButton" type="button">Change Message</button>
+      <p class="click-count">Clicks: <strong id="clickCount">0</strong></p>
+
+      <section class="features" aria-label="Page features">
+        <article>
+          <span>⚡</span>
+          <h2>Simple</h2>
+          <p>Easy to read and customize.</p>
+        </article>
+        <article>
+          <span>🎨</span>
+          <h2>Styled</h2>
+          <p>Modern colors and responsive layout.</p>
+        </article>
+        <article>
+          <span>🖱️</span>
+          <h2>Interactive</h2>
+          <p>Buttons respond instantly.</p>
+        </article>
+      </section>
     </main>
 
+    <script src="theme.js"></script>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
