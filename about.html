@@ -8,7 +8,9 @@
   </head>
   <body>
     <nav class="navigation" aria-label="Main navigation">
-      <a class="brand" href="index.html">My Page</a>
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">M</span> My Page</a
+      >
       <div class="nav-links">
         <a href="index.html">Home</a>
         <a href="about.html" aria-current="page">About</a>
@@ -19,14 +21,26 @@
     </nav>
 
     <main class="container">
+      <div class="hero-badge"><span></span> Project overview</div>
       <p class="eyebrow">ABOUT THIS PROJECT</p>
       <h1>Built with HTML, CSS &amp; JavaScript</h1>
       <p class="feature-copy">
         This small demo shows how a responsive page can use separate files for
         structure, styling, and behavior.
       </p>
-      <a href="index.html"><button type="button">Back to Home</button></a>
+      <a href="index.html"><button type="button">← Back to Home</button></a>
+
+      <section class="quick-stats" aria-label="Technology details">
+        <div><strong>HTML</strong><span>Structure</span></div>
+        <div><strong>CSS</strong><span>Styling</span></div>
+        <div><strong>JS</strong><span>Behavior</span></div>
+        <div><strong>2</strong><span>Pages</span></div>
+      </section>
     </main>
+
+    <footer>
+      <p>Simple, modern, and easy to expand.</p>
+    </footer>
 
     <script src="theme.js"></script>
   </body>

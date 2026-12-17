@@ -9,7 +9,9 @@
   </head>
   <body>
     <nav class="navigation" aria-label="Main navigation">
-      <a class="brand" href="index.html">My Page</a>
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">M</span> My Page</a
+      >
       <div class="nav-links">
         <a href="index.html" aria-current="page">Home</a>
         <a href="about.html">About</a>
@@ -20,30 +22,45 @@
     </nav>
 
     <main class="container">
+      <div class="hero-badge"><span></span> Interactive demo</div>
       <p class="eyebrow">WELCOME</p>
       <h1 id="heading">Hello, World!</h1>
       <p id="description">Click the button to change the message.</p>
-      <button id="changeButton" type="button">Change Message</button>
+      <button id="changeButton" class="primary-button" type="button">
+        <span>Change Message</span>
+        <span aria-hidden="true">→</span>
+      </button>
       <p class="click-count">Clicks: <strong id="clickCount">0</strong></p>
 
       <section class="features" aria-label="Page features">
         <article>
-          <span>⚡</span>
+          <span class="feature-icon">⚡</span>
           <h2>Simple</h2>
           <p>Easy to read and customize.</p>
         </article>
         <article>
-          <span>🎨</span>
+          <span class="feature-icon">🎨</span>
           <h2>Styled</h2>
           <p>Modern colors and responsive layout.</p>
         </article>
         <article>
-          <span>🖱️</span>
+          <span class="feature-icon">🖱️</span>
           <h2>Interactive</h2>
           <p>Buttons respond instantly.</p>
         </article>
       </section>
+
+      <section class="quick-stats" aria-label="Project information">
+        <div><strong>3</strong><span>Languages</span></div>
+        <div><strong>5</strong><span>Files</span></div>
+        <div><strong>100%</strong><span>Responsive</span></div>
+        <div><strong>24/7</strong><span>Available</span></div>
+      </section>
     </main>
+
+    <footer>
+      <p>Made with HTML, CSS &amp; JavaScript</p>
+    </footer>
 
     <script src="theme.js"></script>
     <script src="script.js"></script>
